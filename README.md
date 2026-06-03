@@ -54,7 +54,8 @@ Developed executive dashboards tracking OTIF, transportation cost, service level
 
 ## 🌎 Connect With Me
 
-[LinkedIn](www.linkedin.com/in/santhosh-kalpana)
+🔗 LinkedIn: https://www.linkedin.com/in/santhosh-kalpana
+
 📧 Email: santhosh.kalpana17@gmail.com
 
 > "Turning data into decisions."
