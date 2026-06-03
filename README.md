@@ -6,7 +6,7 @@ I'm passionate about transforming data into business value through analytics, ma
 
 🔹 Senior Business Analyst (Data) at Lennox International  
 🔹 MS in Industrial Engineering (Data Science & Operations Research)  
-🔹 Experience in Supply Chain Analytics, Transportation, ETL, Databricks, Power BI, and Machine Learning  
+🔹 3+ Years of Experience in Data Analytics, Machine Learning and Supply Chain Network Modeling.    
 
 ---
 ## 🚀 Skills & Expertise
@@ -36,13 +36,12 @@ Qlik • Alteryx • Excel • Essbase • JIRA
 - SAP BW Query Designer
 
 ### 🎯 Core Areas
+- Data Analytics
+- Machine Learning
+- Dashboarding & KPI Development
 - Supply Chain Analytics
 - Transportation Analytics
 - Network Optimization
-- Cost Modeling
-- ETL & Data Engineering
-- KPI Design & Executive Reporting
-- Forecasting & Scenario Planning
 ---
 
 ## 📊 Featured Projects
@@ -50,7 +49,7 @@ Qlik • Alteryx • Excel • Essbase • JIRA
 ### 🚚 Transportation Cost Prediction
 Built a machine learning solution to predict transportation costs before invoices are received.
 
-**Tools:** Python, XGBoost, SQL, Power BI
+**Tools:** Python, SQL, Power BI
 
 ### 📦 Supply Chain Digital Twin
 Designed supply chain network simulations to evaluate inventory and transportation strategies.
@@ -62,16 +61,7 @@ Developed executive dashboards tracking OTIF, transportation cost, service level
 
 ## 🌎 Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL)
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
-
----
+[LinkedIn](www.linkedin.com/in/santhosh-kalpana)
+📧 Email: santhosh.kalpana17@gmail.com
 
 > "Turning data into decisions."
