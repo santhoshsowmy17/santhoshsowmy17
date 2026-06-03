@@ -35,13 +35,6 @@ Qlik • Alteryx • Excel • Essbase • JIRA
 - AMPL
 - SAP BW Query Designer
 
-### 🎯 Core Areas
-- Data Analytics
-- Machine Learning
-- Dashboarding & KPI Development
-- Supply Chain Analytics
-- Transportation Analytics
-- Network Optimization
 ---
 
 ## 📊 Featured Projects
